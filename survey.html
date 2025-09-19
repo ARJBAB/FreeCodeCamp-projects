@@ -1,0 +1,104 @@
+        <DOCTYPE html>
+          <html lang="en">
+            <head>
+              <meta charset="UTF-8">
+              <title> The PurityLuxe</title>
+              <link rel="stylesheet" href="survey.css">
+            </head>
+            <body>
+              <h1 id="title"> ThePurityLuxe Survey Form</h1>
+              <p id="description"> “We’d love your feedback — help us tailor luxury to you.”</p>
+              <form id="survey-form">
+                <div class="container">
+                  <section id="demographics">
+                    <h3 class="section">About You</h3>
+                     <label id="name-label" class="block"> Full Name(optional)<input type="text" id="name" placeholder="Name" required> </input></label>
+                     <label id="email-label" class="block">Email<input type="email" id="email" placeholder="Email" class="block" required></label>
+                     <label id="number-label" > Phone Number   <input type="number" id="number" placeholder="Phone Number" size="50" class="block"  required> </input></label>
+                     <p> Age Group</p>
+                     <label><input type="radio" name="age" value="0" checked> 18-25</label>
+                     <label><input type="radio" name="age" value="1"> 26-35</label>
+                     <label><input type="radio" name="age" value="2"> 36-45</label>
+                     <label><input type="radio" name="age" value="3"> 45+</label>
+                     
+
+                      <label for="dropdown" class="block"> Location</label>
+                     <select id="dropdown">
+                  <option> States</option>
+                  <option>Abia</option>
+                  <option>Adamawa</option>
+                  <option>Akwa-ibom</option>
+                  <option> Anambra</option>
+                  <option>Lagos</option>
+                  <option>Ogun</option>
+
+                </select>
+              
+
+                  </section>
+
+
+
+                  <section id="preferences">
+                    <h3> Fashion preferences </h3>
+                      <label><input class="inline" name="wears" type="radio" value="0" checked> Western Wear</label>
+                      <label><input class="inline" name="wears" type="radio" value="1">Native Wear</label>
+                      <label><input class="inline" name="wears" type="radio" value="2">Both Equally</label>
+
+                         <p> Favorite outfit type </p>
+                    <label><input class="inline" type="checkbox" value="0" checked>  Dresses</label>
+                    <label><input class="inline" type="checkbox" value="1">  Suit</label>
+                    <label><input class="inline" type="checkbox" value="2">  Agbada</label>
+                    <label><input class="inline" type="checkbox" value="2">  Ankara Gown</label>
+                    <label><input class="inline" type="checkbox" value="2">  Casual Luxe</label>
+                      
+
+                      <p> How often do you shop for new clothing?</p>
+                      <label><input type="radio" name="often"> Monthly</label>
+                      <label><input type="radio" name="often"> Occasionally</label>
+                     <label> <input type="radio" name="often"> Special Events Only</label>
+                  </section>
+                  
+                  
+                  <section id="insight">
+                    <h3 class="quality">Quality and Price Insight</h3>
+                    <p> What matters most when buying clothes?</p>
+                    <label><input type="radio" name="what-matters" > Fit</label>
+                    <label><input type="radio" name="what-matters" > Quality</label>
+                    <label><input type="radio" name="what-matters" > Price</label>
+                    <label><input type="radio" name="what-matters" > Brand Image</label>
+
+
+
+
+                    <p>Price range you usually spend on outfit</p>
+                    <label for="price" class="inline"> ₦100,000<input type="range" class="inline" name="amount" id="price" value="50"></label>
+
+                  </section>
+
+
+
+
+                  <section>
+                    <h3>Shopping Experience</h3>
+                    <p>Where would you like to see from ThePurityLuxe</p>
+                    <label><input type="radio" name="see" value="0" id="insta"> Instagram</label>
+                    <label><input type="radio" name="see" value="1" id="OS"> Online Store</label>
+                    <label><input type="radio" name="see" value="2" id="Tailor">  Tailor</label>
+                    <label><input type="radio" name="see" value="3" id="rtw"> Ready To Wear</label>
+                    <label><input type="radio" name="see" value="4" id="Custom"> Custom Made</label>
+
+                  </section>
+
+              <textarea id="comments" rows="5" cols="30" required class="block"></textarea>
+              <input type="submit" id="submit" class="submit">
+              
+               </div>
+              </form>
+            </body>
+          </html>
+        
+        
+        
+        
+      
